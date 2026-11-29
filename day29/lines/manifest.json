@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "de-a1-day29-s01",
+   "fr": "Guten Tag, ich heiße Ahmed.",
+   "ar": "نهارك سعيد، اسمي أحمد",
+   "bytes": 19584
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "de-a1-day29-s02",
+   "fr": "Ich komme aus Ägypten.",
+   "ar": "أنا جاي من مصر",
+   "bytes": 14208
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "de-a1-day29-s03",
+   "fr": "Ich habe eine Schwester.",
+   "ar": "عندي أخت",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "de-a1-day29-s04",
+   "fr": "Es ist halb neun.",
+   "ar": "الساعة تمانية ونص",
+   "bytes": 12288
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "de-a1-day29-s05",
+   "fr": "Ich möchte einen Kaffee, bitte.",
+   "ar": "عايز قهوة من فضلك",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "de-a1-day29-s06",
+   "fr": "Wo ist der Bahnhof?",
+   "ar": "فين المحطة؟",
+   "bytes": 11904
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "de-a1-day29-s07",
+   "fr": "Heute ist es sonnig.",
+   "ar": "النهارده مشمس",
+   "bytes": 15168
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "de-a1-day29-s08",
+   "fr": "Ich spiele gern Fußball.",
+   "ar": "بحب ألعب كورة",
+   "bytes": 13248
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "de-a1-day29-s09",
+   "fr": "Ich verstehe nicht.",
+   "ar": "مش فاهم",
+   "bytes": 11712
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "de-a1-day29-s10",
+   "fr": "Danke und tschüss!",
+   "ar": "شكراً ومع السلامة",
+   "bytes": 16512
+  }
+ ]
+}
