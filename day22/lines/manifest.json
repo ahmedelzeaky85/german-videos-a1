@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "de-a1-day22-s01",
+   "fr": "Ich habe Zeit.",
+   "ar": "عندي وقت",
+   "bytes": 10944
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "de-a1-day22-s02",
+   "fr": "Du bist nett.",
+   "ar": "إنت لطيف",
+   "bytes": 9792
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "de-a1-day22-s03",
+   "fr": "Er geht nach Hause.",
+   "ar": "بيروح البيت",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "de-a1-day22-s04",
+   "fr": "Wir machen Hausaufgaben.",
+   "ar": "بنعمل الواجب",
+   "bytes": 14592
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "de-a1-day22-s05",
+   "fr": "Ihr kommt aus Syrien.",
+   "ar": "انتو جايين من سوريا",
+   "bytes": 14784
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "de-a1-day22-s06",
+   "fr": "Sie sehen einen Film.",
+   "ar": "بيتفرجوا على فيلم",
+   "bytes": 15744
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "de-a1-day22-s07",
+   "fr": "Ich will Wasser trinken.",
+   "ar": "عايز أشرب مياه",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "de-a1-day22-s08",
+   "fr": "Du kannst gut schwimmen.",
+   "ar": "بتعرف تسبح كويس",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "de-a1-day22-s09",
+   "fr": "Wir müssen gehen.",
+   "ar": "لازم نمشي",
+   "bytes": 11328
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "de-a1-day22-s10",
+   "fr": "Ich möchte Deutsch sprechen.",
+   "ar": "عايز أتكلم ألماني",
+   "bytes": 17088
+  }
+ ]
+}

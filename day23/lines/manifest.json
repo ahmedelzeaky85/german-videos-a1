@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "de-a1-day23-s01",
+   "fr": "Ich bin nicht müde.",
+   "ar": "أنا مش تعبان",
+   "bytes": 13248
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "de-a1-day23-s02",
+   "fr": "Das ist kein Problem.",
+   "ar": "مفيش مشكلة",
+   "bytes": 12672
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "de-a1-day23-s03",
+   "fr": "Ich habe keine Zeit.",
+   "ar": "معنديش وقت",
+   "bytes": 14784
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "de-a1-day23-s04",
+   "fr": "Er kommt nicht heute.",
+   "ar": "مش جاي النهارده",
+   "bytes": 12864
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "de-a1-day23-s05",
+   "fr": "Ich weiß es nicht.",
+   "ar": "مش عارف",
+   "bytes": 13824
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "de-a1-day23-s06",
+   "fr": "Das ist nicht teuer.",
+   "ar": "ده مش غالي",
+   "bytes": 11712
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "de-a1-day23-s07",
+   "fr": "Wir haben kein Auto.",
+   "ar": "معندناش عربية",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "de-a1-day23-s08",
+   "fr": "Sie spricht nicht Spanisch.",
+   "ar": "مابتتكلمش إسباني",
+   "bytes": 15168
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "de-a1-day23-s09",
+   "fr": "Nein, danke.",
+   "ar": "لا شكراً",
+   "bytes": 11328
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "de-a1-day23-s10",
+   "fr": "Das stimmt nicht.",
+   "ar": "ده مش صح",
+   "bytes": 11712
+  }
+ ]
+}
