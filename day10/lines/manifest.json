@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 10,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "de-a1-day10-s01",
+   "fr": "Einen Tisch für zwei, bitte.",
+   "ar": "ترابيزة لاتنين من فضلك",
+   "bytes": 15552
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "de-a1-day10-s02",
+   "fr": "Die Speisekarte, bitte.",
+   "ar": "المنيو من فضلك",
+   "bytes": 13632
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "de-a1-day10-s03",
+   "fr": "Was empfehlen Sie?",
+   "ar": "إيه اللي بتنصح بيه؟",
+   "bytes": 11904
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "de-a1-day10-s04",
+   "fr": "Ich nehme das Hähnchen.",
+   "ar": "هاخد الفراخ",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "de-a1-day10-s05",
+   "fr": "Ich hätte gern einen Salat.",
+   "ar": "أريد سلطة",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "de-a1-day10-s06",
+   "fr": "Ist das scharf?",
+   "ar": "ده حار؟",
+   "bytes": 12672
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "de-a1-day10-s07",
+   "fr": "Die Rechnung, bitte.",
+   "ar": "الحساب من فضلك",
+   "bytes": 13632
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "de-a1-day10-s08",
+   "fr": "Zusammen oder getrennt?",
+   "ar": "سوا ولا لوحدك؟",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "de-a1-day10-s09",
+   "fr": "Stimmt so.",
+   "ar": "الباقي ليك",
+   "bytes": 9408
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "de-a1-day10-s10",
+   "fr": "Das war sehr lecker.",
+   "ar": "كان لذيذ جداً",
+   "bytes": 11904
+  }
+ ]
+}
