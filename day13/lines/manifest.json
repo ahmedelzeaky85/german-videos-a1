@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "de-a1-day13-s01",
+   "fr": "Ich wohne in einer Wohnung.",
+   "ar": "أنا ساكن في شقة",
+   "bytes": 13248
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "de-a1-day13-s02",
+   "fr": "Die Wohnung hat drei Zimmer.",
+   "ar": "الشقة فيها تلات أوض",
+   "bytes": 15552
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "de-a1-day13-s03",
+   "fr": "Das Wohnzimmer ist groß.",
+   "ar": "الصالة كبيرة",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "de-a1-day13-s04",
+   "fr": "Die Küche ist neu.",
+   "ar": "المطبخ جديد",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "de-a1-day13-s05",
+   "fr": "Im Bad ist ein Spiegel.",
+   "ar": "في الحمام مرايا",
+   "bytes": 17472
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "de-a1-day13-s06",
+   "fr": "Das Bett steht im Schlafzimmer.",
+   "ar": "السرير في أوضة النوم",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "de-a1-day13-s07",
+   "fr": "Wir haben einen Balkon.",
+   "ar": "عندنا بلكونة",
+   "bytes": 12864
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "de-a1-day13-s08",
+   "fr": "Die Miete ist hoch.",
+   "ar": "الإيجار عالي",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "de-a1-day13-s09",
+   "fr": "Das Fenster ist offen.",
+   "ar": "الشباك مفتوح",
+   "bytes": 12672
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "de-a1-day13-s10",
+   "fr": "Zu Hause ist es schön.",
+   "ar": "في البيت حلو",
+   "bytes": 16512
+  }
+ ]
+}

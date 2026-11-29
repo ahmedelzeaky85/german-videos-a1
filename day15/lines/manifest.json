@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "de-a1-day15-s01",
+   "fr": "Ich fahre mit dem Bus.",
+   "ar": "بركب الأتوبيس",
+   "bytes": 14784
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "de-a1-day15-s02",
+   "fr": "Der Zug kommt in fünf Minuten.",
+   "ar": "القطر هيجي بعد خمس دقايق",
+   "bytes": 16704
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "de-a1-day15-s03",
+   "fr": "Wo ist der Bahnhof?",
+   "ar": "فين المحطة؟",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "de-a1-day15-s04",
+   "fr": "Eine Fahrkarte nach Berlin, bitte.",
+   "ar": "تذكرة لبرلين من فضلك",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "de-a1-day15-s05",
+   "fr": "Ich gehe zu Fuß.",
+   "ar": "بمشي",
+   "bytes": 12672
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "de-a1-day15-s06",
+   "fr": "Das Taxi ist da.",
+   "ar": "التاكسي وصل",
+   "bytes": 13248
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "de-a1-day15-s07",
+   "fr": "Wie komme ich zum Flughafen?",
+   "ar": "أوصل المطار إزاي؟",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "de-a1-day15-s08",
+   "fr": "Gehen Sie geradeaus.",
+   "ar": "امشي على طول",
+   "bytes": 15552
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "de-a1-day15-s09",
+   "fr": "Dann links und dann rechts.",
+   "ar": "وبعدين شمال وبعدين يمين",
+   "bytes": 18048
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "de-a1-day15-s10",
+   "fr": "Es ist nicht weit.",
+   "ar": "مش بعيد",
+   "bytes": 10944
+  }
+ ]
+}
