@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "de-a1-day26-s01",
+   "fr": "Ich suche eine Hose.",
+   "ar": "بدور على بنطلون",
+   "bytes": 15552
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "de-a1-day26-s02",
+   "fr": "Das T-Shirt ist zu klein.",
+   "ar": "التيشرت صغير أوي",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "de-a1-day26-s03",
+   "fr": "Haben Sie das in Größe M?",
+   "ar": "عندكم ده مقاس M؟",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "de-a1-day26-s04",
+   "fr": "Die Schuhe passen gut.",
+   "ar": "الجزمة مناسبة",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "de-a1-day26-s05",
+   "fr": "Ich trage heute ein Hemd.",
+   "ar": "النهارده لابس قميص",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "de-a1-day26-s06",
+   "fr": "Der Mantel ist warm.",
+   "ar": "المعطف دافي",
+   "bytes": 14208
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "de-a1-day26-s07",
+   "fr": "Kann ich das anprobieren?",
+   "ar": "أقدر أجربه؟",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "de-a1-day26-s08",
+   "fr": "Die Farbe gefällt mir.",
+   "ar": "اللون عاجبني",
+   "bytes": 13632
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "de-a1-day26-s09",
+   "fr": "Das nehme ich.",
+   "ar": "هاخده",
+   "bytes": 11712
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "de-a1-day26-s10",
+   "fr": "Wo ist die Kasse?",
+   "ar": "فين الكاشير؟",
+   "bytes": 11712
+  }
+ ]
+}

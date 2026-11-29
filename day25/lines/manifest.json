@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "de-a1-day25-s01",
+   "fr": "Die Bank ist neben der Post.",
+   "ar": "البنك جنب البوسطة",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "de-a1-day25-s02",
+   "fr": "Das Kino ist gegenüber dem Park.",
+   "ar": "السينما قدام الحديقة",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "de-a1-day25-s03",
+   "fr": "Wo ist die Toilette?",
+   "ar": "فين الحمام؟",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "de-a1-day25-s04",
+   "fr": "Das Museum ist in der Nähe.",
+   "ar": "المتحف قريب",
+   "bytes": 14784
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "de-a1-day25-s05",
+   "fr": "Die Schule ist hinter dem Bahnhof.",
+   "ar": "المدرسة ورا المحطة",
+   "bytes": 20544
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "de-a1-day25-s06",
+   "fr": "Ich suche ein Hotel.",
+   "ar": "بدور على فندق",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "de-a1-day25-s07",
+   "fr": "Gibt es hier ein Café?",
+   "ar": "في كافيه هنا؟",
+   "bytes": 15744
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "de-a1-day25-s08",
+   "fr": "Die Apotheke ist an der Ecke.",
+   "ar": "الصيدلية على الناصية",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "de-a1-day25-s09",
+   "fr": "Die Stadt ist sehr schön.",
+   "ar": "المدينة جميلة جداً",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "de-a1-day25-s10",
+   "fr": "Entschuldigung, wo ist das Zentrum?",
+   "ar": "عن إذنك، فين وسط البلد؟",
+   "bytes": 19968
+  }
+ ]
+}
