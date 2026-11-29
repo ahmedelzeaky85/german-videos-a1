@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "de-a1-day21-s01",
+   "fr": "Was ist das?",
+   "ar": "ده إيه؟",
+   "bytes": 10944
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "de-a1-day21-s02",
+   "fr": "Wer ist das?",
+   "ar": "ده مين؟",
+   "bytes": 10368
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "de-a1-day21-s03",
+   "fr": "Wo wohnst du?",
+   "ar": "ساكن فين؟",
+   "bytes": 9792
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "de-a1-day21-s04",
+   "fr": "Wann kommst du?",
+   "ar": "هتيجي إمتى؟",
+   "bytes": 10944
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "de-a1-day21-s05",
+   "fr": "Warum lernst du Deutsch?",
+   "ar": "ليه بتتعلم ألماني؟",
+   "bytes": 14784
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "de-a1-day21-s06",
+   "fr": "Wie viele Brüder hast du?",
+   "ar": "عندك كام أخ؟",
+   "bytes": 13632
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "de-a1-day21-s07",
+   "fr": "Welche Farbe magst du?",
+   "ar": "بتحب أنهي لون؟",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "de-a1-day21-s08",
+   "fr": "Kannst du mir helfen?",
+   "ar": "تقدر تساعدني؟",
+   "bytes": 13248
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "de-a1-day21-s09",
+   "fr": "Können Sie das wiederholen?",
+   "ar": "ممكن تعيد ده؟",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "de-a1-day21-s10",
+   "fr": "Ich verstehe nicht.",
+   "ar": "مش فاهم",
+   "bytes": 12288
+  }
+ ]
+}

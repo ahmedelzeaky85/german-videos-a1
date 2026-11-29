@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "de-a1-day19-s01",
+   "fr": "Was machst du in der Freizeit?",
+   "ar": "بتعمل إيه في وقت فراغك؟",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "de-a1-day19-s02",
+   "fr": "Ich spiele gern Fußball.",
+   "ar": "بحب ألعب كورة",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "de-a1-day19-s03",
+   "fr": "Ich lese viele Bücher.",
+   "ar": "بقرا كتب كتير",
+   "bytes": 13824
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "de-a1-day19-s04",
+   "fr": "Sie hört gern Musik.",
+   "ar": "بتحب تسمع موسيقى",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "de-a1-day19-s05",
+   "fr": "Wir gehen oft schwimmen.",
+   "ar": "بنروح نسبح كتير",
+   "bytes": 13824
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "de-a1-day19-s06",
+   "fr": "Er kocht sehr gut.",
+   "ar": "بيطبخ كويس أوي",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "de-a1-day19-s07",
+   "fr": "Ich fotografiere gern.",
+   "ar": "بحب أصور",
+   "bytes": 15552
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "de-a1-day19-s08",
+   "fr": "Am Sonntag wandern wir.",
+   "ar": "الأحد بنتمشى في الجبل",
+   "bytes": 13632
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "de-a1-day19-s09",
+   "fr": "Spielst du ein Instrument?",
+   "ar": "بتعزف آلة؟",
+   "bytes": 13248
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "de-a1-day19-s10",
+   "fr": "Ich spiele Gitarre.",
+   "ar": "بعزف جيتار",
+   "bytes": 12288
+  }
+ ]
+}
