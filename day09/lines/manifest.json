@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "de-a1-day09-s01",
+   "fr": "Ich habe Hunger.",
+   "ar": "أنا جعان",
+   "bytes": 13632
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "de-a1-day09-s02",
+   "fr": "Ich habe Durst.",
+   "ar": "أنا عطشان",
+   "bytes": 10368
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "de-a1-day09-s03",
+   "fr": "Ich möchte ein Wasser.",
+   "ar": "عايز مياه",
+   "bytes": 11328
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "de-a1-day09-s04",
+   "fr": "Das Brot ist frisch.",
+   "ar": "العيش طازة",
+   "bytes": 16704
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "de-a1-day09-s05",
+   "fr": "Ich esse gern Reis.",
+   "ar": "بحب آكل أرز",
+   "bytes": 11904
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "de-a1-day09-s06",
+   "fr": "Möchtest du Tee oder Kaffee?",
+   "ar": "عايز شاي ولا قهوة؟",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "de-a1-day09-s07",
+   "fr": "Das schmeckt gut.",
+   "ar": "ده طعمه حلو",
+   "bytes": 11712
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "de-a1-day09-s08",
+   "fr": "Die Suppe ist heiß.",
+   "ar": "الشوربة سخنة",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "de-a1-day09-s09",
+   "fr": "Ich trinke keinen Kaffee.",
+   "ar": "مبشربش قهوة",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "de-a1-day09-s10",
+   "fr": "Guten Appetit!",
+   "ar": "بالهنا والشفا",
+   "bytes": 10752
+  }
+ ]
+}

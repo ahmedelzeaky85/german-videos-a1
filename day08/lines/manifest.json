@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "de-a1-day08-s01",
+   "fr": "Wie spät ist es?",
+   "ar": "الساعة كام؟",
+   "bytes": 11328
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "de-a1-day08-s02",
+   "fr": "Es ist acht Uhr.",
+   "ar": "الساعة تمانية",
+   "bytes": 11712
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "de-a1-day08-s03",
+   "fr": "Es ist halb neun.",
+   "ar": "الساعة تمانية ونص",
+   "bytes": 11712
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "de-a1-day08-s04",
+   "fr": "Es ist Viertel nach zehn.",
+   "ar": "الساعة عشرة وربع",
+   "bytes": 14592
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "de-a1-day08-s05",
+   "fr": "Der Zug fährt um zwölf Uhr ab.",
+   "ar": "القطر بيمشي الساعة اتناشر",
+   "bytes": 17472
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "de-a1-day08-s06",
+   "fr": "Ich stehe um sieben Uhr auf.",
+   "ar": "بصحى الساعة سبعة",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "de-a1-day08-s07",
+   "fr": "Um wie viel Uhr beginnt der Kurs?",
+   "ar": "الكورس بيبدأ الساعة كام؟",
+   "bytes": 15744
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "de-a1-day08-s08",
+   "fr": "Um neun Uhr.",
+   "ar": "الساعة تسعة",
+   "bytes": 10368
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "de-a1-day08-s09",
+   "fr": "Ich habe keine Zeit.",
+   "ar": "معنديش وقت",
+   "bytes": 12288
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "de-a1-day08-s10",
+   "fr": "Bis später!",
+   "ar": "أشوفك بعدين",
+   "bytes": 9024
+  }
+ ]
+}
